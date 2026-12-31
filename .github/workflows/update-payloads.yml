@@ -30,7 +30,10 @@ jobs:
           _, ver, name, url = max(found)
           data = {"name": "v0idFPS", "payloads": [{
               "name": "v0idFPS", "filename": name, "url": url,
-              "version": "v" + ver, "category": "Utilities & Tools"}]}
+              "version": "v" + ver, "category": "Utilities & Tools",
+              "description": "Lifts the 30 FPS limit in PS4 and PS5 games",
+              "details_url": "https://raw.githubusercontent.com/v0idwalker-ai855/v0idFPS/main/CHANGELOG.md",
+              "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases"}]}
           with open("repo.json", "w") as out:
               json.dump(data, out, indent=2)
           print("Newest:", name)
