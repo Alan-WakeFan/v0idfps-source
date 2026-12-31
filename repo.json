@@ -1,0 +1,12 @@
+{
+  "name": "v0idFPS",
+  "payloads": [
+    {
+      "name": "v0idFPS",
+      "filename": "v0idFPS_v0.58.elf",
+      "url": "https://raw.githubusercontent.com/v0idwalker-ai855/v0idFPS/main/update/v0idFPS_v0.58.elf",
+      "version": "v0.58",
+      "category": "Utilities & Tools"
+    }
+  ]
+}
