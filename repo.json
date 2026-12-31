@@ -6,7 +6,10 @@
       "filename": "v0idFPS_v0.58.elf",
       "url": "https://raw.githubusercontent.com/v0idwalker-ai855/v0idFPS/main/update/v0idFPS_v0.58.elf",
       "version": "v0.58",
-      "category": "Utilities & Tools"
+      "category": "Utilities & Tools",
+      "description": "Lifts the 30 FPS limit in PS4 and PS5 games",
+      "details_url": "https://raw.githubusercontent.com/v0idwalker-ai855/v0idFPS/main/CHANGELOG.md",
+      "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases"
     }
   ]
 }
